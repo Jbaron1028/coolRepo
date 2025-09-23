@@ -14,26 +14,26 @@
 
 
         System.out.printf("%d %s %s: Total Mileage: %.1f, Fuel: %.1f/%.1f, MPG: %.1f\n",
-                        vehicle1.year,
-                        vehicle1.make,
-                        vehicle1.model,
-                        vehicle1.mileage,
-                        vehicle1.currentFuel,
-                        vehicle1.fuelCapacity,
-                        vehicle1.fuelEfficiency
+                        vehicle1.getYear(),
+                        vehicle1.getMake(),
+                        vehicle1.getModel(),
+                        vehicle1.getMileage(),
+                        vehicle1.getCurrentFuel(),
+                        vehicle1.getFuelCapacity(),
+                        vehicle1.getFuelEfficiency()
                         );
 
         Vehicle vehicle2 = new Vehicle("Bugatti", "chiron", 2024, 200.5,
                                     3.0, 26.4, 8.0);
 
          System.out.printf("%d %s %s: Total Mileage: %.1f, Fuel: %.1f/%.1f, MPG: %.1f\n",
-                        vehicle2.year,
-                        vehicle2.make,
-                        vehicle2.model,
-                        vehicle2.mileage,
-                        vehicle2.currentFuel,
-                        vehicle2.fuelCapacity,
-                        vehicle2.fuelEfficiency
+                        vehicle2.getYear(),
+                        vehicle2.getMake(),
+                        vehicle2.getModel(),
+                        vehicle2.getMileage(),
+                        vehicle2.getCurrentFuel(),
+                        vehicle2.getFuelCapacity(),
+                        vehicle2.getFuelEfficiency()
                         );    
 /* 
             // drive vehicle 1 150 miles

@@ -7,19 +7,19 @@
 
 public class Vehicle {
     //the vehicle make
-    public String make;
+    private String make;
     //vehicle
-    public String model;
+    private String model;
     //year
-    public int year;
+    private int year;
     //mileage
-    public double mileage = 0.0;
+    private double mileage = 0.0;
     //how much fuel the car has
-    public double currentFuel;
+    private double currentFuel;
     //fuel capacity
-    public double fuelCapacity;
+    private double fuelCapacity;
     //fuel efficiency
-    public double fuelEfficiency;
+    private double fuelEfficiency;
     /** 
      * @param make the make of the car
      * @param model the model of the vehicle
@@ -39,6 +39,15 @@ public class Vehicle {
         this.fuelCapacity  = fuelCapacity;
         this.fuelEfficiency = fuelEfficiency;
     }
+
+    public String getMake() {return make;}
+    public String getModel() {return model;}
+    public int getYear() {return year;}
+    public double getMileage() {return mileage;}
+    public double getCurrentFuel() {return currentFuel;}
+    public double getFuelCapacity() {return fuelCapacity;}
+    public double getFuelEfficiency() {return fuelEfficiency;}
+
 
 
 }
