@@ -47,7 +47,31 @@ public class Vehicle {
     public double getCurrentFuel() {return currentFuel;}
     public double getFuelCapacity() {return fuelCapacity;}
     public double getFuelEfficiency() {return fuelEfficiency;}
+    /**
+     * drives a vehicle a certain numbe of miles based on how much fuel i have
+     * @param miles the number of miles to attempt to drive
+     * @return the actual number of miles driven 
+     */
+    public double drive(double miles){
+        // figure out how much fuel i need
+        double fuelNeeded = miles/fuelEfficiency;
+        double milesTraveled;
+        if (fuelNeeded>currentFuel){
+            milesTraveled = currentFuel*fuelEfficiency;
+            currentFuel = 0;
+        }
+        else{
+            milesTraveled = miles;
+            currentFuel -= fuelNeeded;
+        }
+        mileage += milesTraveled;
+        return milesTraveled;
 
 
+    }
+
+    public String toString(){
+        return Integer.toString() + year + " " + make + " " + model " " + mileage + "miles driven" 
+    }
 
 }

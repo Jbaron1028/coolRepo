@@ -34,7 +34,12 @@
                         vehicle2.getCurrentFuel(),
                         vehicle2.getFuelCapacity(),
                         vehicle2.getFuelEfficiency()
-                        );    
+                        );  
+                        System.out.println("vehicle 1 driving 150 miles");
+                        double milesDriven = vehicle1.drive(150);
+                        System.out.printf("Drove %.1f miles\n", milesDriven);
+
+
 /* 
             // drive vehicle 1 150 miles
             // check that I have enough gas
